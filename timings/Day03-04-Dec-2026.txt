@@ -1,0 +1,3 @@
+4 hours - revised linux youtube sessions
+1 hour - practice commands like adduser, passwrd, ps, top, kill, pkill, pgrep
+0.5 hour - practice english speaking
