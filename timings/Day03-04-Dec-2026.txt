@@ -2,3 +2,4 @@
 1 hour - practice commands like adduser, passwrd, ps, top, kill, pkill, pgrep
 0.5 - coding practice from DevOps_Hands_On_Practice_L2 of Week1 of Day3
 0.5 hour - practice english speaking
+
