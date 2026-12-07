@@ -1,0 +1,3 @@
+4 hours - revised git youtube session
+1 hour - practice git commands like git clone, git branch, git checkout, git push, git pull, git reset, git stash, git stash pop and git restore 
+0.5 - coding practice from DevOps_Hands_On_Practice_L2 of Week1 of Day5
