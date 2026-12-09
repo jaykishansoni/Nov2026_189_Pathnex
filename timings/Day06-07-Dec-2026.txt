@@ -1,0 +1,5 @@
+2 hours - attend live aws session on youtube
+5 hours - revised aws youtube session from previous batches
+1 hour - created EC2 instance and practice linux commands
+0.5 hour - practice english speaking
+0.5 - coding practice from DevOps_Hands_On_Practice_L2 of Week1 of Day6
