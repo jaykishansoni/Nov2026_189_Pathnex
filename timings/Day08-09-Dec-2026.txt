@@ -1,0 +1,4 @@
+2.5 hours - attend live aws session on youtube
+3 hours - revised aws youtube session from previous batches
+0.5 - coding practice from DevOps_Hands_On_Practice_L2 of Week2 of Day8
+0.5 - created introduction video
