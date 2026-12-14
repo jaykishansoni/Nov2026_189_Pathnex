@@ -1,0 +1,4 @@
+3 hours - attend live kubernetes class2 session
+2 hours - revised kubernetes youtube session from previous batches
+0.5 hour - attend evening session
+0.5 hour - coding practice from DevOps_Hands_On_Practice_L2 of Week2 of Day12 and created introduction video
