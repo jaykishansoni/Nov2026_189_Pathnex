@@ -1,0 +1,4 @@
+2.5 hours - attend live helm chart class session
+3 hours - revised helm chart youtube session from previous batch
+0.5 hour - attend evening session
+0.5 hour - coding practice from DevOps_Hands_On_Practice_L2 of Week3 of Day16 and created introduction video
