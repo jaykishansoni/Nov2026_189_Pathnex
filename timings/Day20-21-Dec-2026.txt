@@ -1,0 +1,6 @@
+2 hours - attend live class for Terraform session
+2 hours - revised youtube sessions from previous batchs
+3 hours - Did practical on docker, kubernetes and terraform
+0.5 hour - attend evening session
+0.5 hour - coding practice from DevOps_Hands_On_Practice_L2 of Week3 of Day20 and created introduction video
+
