@@ -1,0 +1,3 @@
+3 hours - attend live class for SRE session
+4 hours - revised youtube sessions from previous batchs
+0.5 hour - coding practice from DevOps_Hands_On_Practice_L2 of Week4 of Day28 and created introduction video
